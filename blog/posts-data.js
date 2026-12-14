@@ -13,7 +13,7 @@ const BLOG_POSTS = [
   },
   {
     slug: "nicky-hilton-lobster-salad-story-etiquette-generosity",
-    image: "images/nicky-hilton-lobster-salad-story.svg",
+    image: "images/nicky-hilton-nanny-illustrative.jpg?v=1",
     categoryId: "radical-self-care",
     title: "Nicky Hilton’s Lobster Salad Story: Why a Small Lunch Order Became a Bigger Conversation",
     excerpt: "Nicky Hilton’s lobster salad story sparked debate about etiquette, generosity, and care work. Here’s what happened—and what the conversation can teach us.",
