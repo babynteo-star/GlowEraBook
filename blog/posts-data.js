@@ -1,6 +1,17 @@
 // Newest post first. Each new_blog_post.py run prepends one entry here.
 const BLOG_POSTS = [
   {
+    slug: "nanny-lobster-salad-story-ivy-inspired-recipe-at-home",
+    image: "images/ivy-lobster-cobb-at-home.svg",
+    categoryId: "radical-self-care",
+    title: "The Nanny Lobster Salad Story: An Ivy-Inspired Recipe to Make at Home",
+    excerpt: "The viral nanny lobster salad story sent everyone looking for the dish. Make this generous Ivy-inspired lobster Cobb at home with butter-warmed lobster, crisp greens, avocado, beets, and mustard vinaigrette.",
+    date: "2026-12-14",
+    readTime: "6 min read",
+    category: "Wellness Recipes",
+    tags: ["nanny lobster salad story", "Ivy-inspired lobster salad", "lobster Cobb recipe", "seafood", "home cooking"]
+  },
+  {
     slug: "nicky-hilton-lobster-salad-story-etiquette-generosity",
     image: "images/nicky-hilton-lobster-salad-story.svg",
     categoryId: "radical-self-care",
