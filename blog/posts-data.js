@@ -2,7 +2,7 @@
 const BLOG_POSTS = [
   {
     slug: "nanny-lobster-salad-story-ivy-inspired-recipe-at-home",
-    image: "images/ivy-lobster-cobb-at-home.jpg",
+    image: "images/ivy-lobster-cobb-at-home.jpg?v=3",
     categoryId: "radical-self-care",
     title: "The Nanny Lobster Salad Story: An Ivy-Inspired Recipe to Make at Home",
     excerpt: "The viral nanny lobster salad story sent everyone looking for the dish. Make this generous Ivy-inspired lobster Cobb at home with butter-warmed lobster, crisp greens, avocado, beets, and mustard vinaigrette.",
