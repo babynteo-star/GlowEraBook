@@ -1,6 +1,17 @@
 // Newest post first. Each new_blog_post.py run prepends one entry here.
 const BLOG_POSTS = [
   {
+    slug: "nicky-hilton-lobster-salad-story-etiquette-generosity",
+    image: "images/nicky-hilton-lobster-salad-story.svg",
+    categoryId: "radical-self-care",
+    title: "Nicky Hilton’s Lobster Salad Story: Why a Small Lunch Order Became a Bigger Conversation",
+    excerpt: "Nicky Hilton’s lobster salad story sparked debate about etiquette, generosity, and care work. Here’s what happened—and what the conversation can teach us.",
+    date: "2026-12-14",
+    readTime: "10 min read",
+    category: "Wellness",
+    tags: ["Nicky Hilton", "lobster salad story", "etiquette", "care work", "generosity", "women’s lifestyle"]
+  },
+  {
     slug: "alls-fair-season-2-review-first-three-episodes",
     image: "images/alls-fair-season-2-review.jpg",
     categoryId: "confidence-glow",
