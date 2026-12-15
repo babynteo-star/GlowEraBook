@@ -1,6 +1,17 @@
 // Newest post first. Each new_blog_post.py run prepends one entry here.
 const BLOG_POSTS = [
   {
+    slug: "best-christmas-markets-around-the-world-2026",
+    image: "images/christmas-markets-around-the-world-2026.svg?v=1",
+    categoryId: "confidence-glow",
+    title: "The Best Christmas Markets Around the World to Visit This Holiday Season",
+    excerpt: "From Strasbourg and London to Tokyo, Singapore, Montréal, New York, and Gramado, explore nine Christmas markets and festive events with confirmed 2026–27 dates.",
+    date: "2026-12-15",
+    readTime: "9 min read",
+    category: "Women’s Lifestyle",
+    tags: ["Christmas markets around the world", "Christmas markets 2026", "Christmas travel", "Hyde Park Winter Wonderland", "holiday markets"]
+  },
+  {
     slug: "nanny-lobster-salad-story-ivy-inspired-recipe-at-home",
     image: "images/ivy-lobster-cobb-at-home.jpg?v=3",
     categoryId: "radical-self-care",
