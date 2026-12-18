@@ -1,6 +1,17 @@
 // Newest post first. Each new_blog_post.py run prepends one entry here.
 const BLOG_POSTS = [
   {
+    slug: "pageant-preparation-wellness-confidence-grooming",
+    categoryId: "confidence-glow",
+    title: "Beyond the Crown: Pageant Preparation That Makes Room for You",
+    excerpt: "A thoughtful guide to pageant preparation that makes room for wellness, personal style, grooming, confidence, and rest—without chasing one definition of beauty.",
+    date: "2026-12-18",
+    readTime: "6 min read",
+    category: "Confidence & Glow",
+    image: "images/pageant-wellness-crown-sash.jpg?v=1",
+    tags: ["pageant preparation", "pageant wellness", "pageant grooming", "pageant confidence", "self-care", "healthy pageant preparation"]
+  },
+  {
     slug: "best-christmas-markets-around-the-world-2026",
     image: "images/christmas-markets-around-the-world-2026.svg?v=1",
     categoryId: "confidence-glow",
