@@ -1,6 +1,17 @@
 // Newest post first. Each new_blog_post.py run prepends one entry here.
 const BLOG_POSTS = [
   {
+    slug: "music-festivals-and-fitness-dance-move-self-care",
+    categoryId: "confidence-glow",
+    title: "Music Festivals and Fitness: Dance, Move, and Look After Yourself",
+    excerpt: "From dancing to long walks between stages, discover how to enjoy the movement of a music festival while looking after your comfort, energy, and well-being.",
+    date: "2026-12-21",
+    readTime: "5 min read",
+    category: "Confidence & Glow",
+    image: "images/music-festival-dj-night-stage.jpg?v=1",
+    tags: ["music festivals and fitness","festival wellness","festival fitness","Tomorrowland","Coachella","dance and movement","self-care"]
+  },
+  {
     slug: "pageant-preparation-wellness-confidence-grooming",
     categoryId: "confidence-glow",
     title: "Beyond the Crown: Pageant Preparation That Makes Room for You",
