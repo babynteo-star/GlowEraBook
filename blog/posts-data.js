@@ -8,7 +8,7 @@ const BLOG_POSTS = [
     date: "2026-12-21",
     readTime: "5 min read",
     category: "Confidence & Glow",
-    image: "images/music-festival-dj-night-stage.jpg?v=1",
+    image: "images/music-festival-dj-night-stage-final.jpg?v=1",
     tags: ["music festivals and fitness","festival wellness","festival fitness","Tomorrowland","Coachella","dance and movement","self-care"]
   },
   {
